@@ -1,0 +1,9 @@
+{
+  "attempts": 0,
+  "responsesSent": 0,
+  "confirmedRides": 0,
+  "cancelledByOthers": 0,
+  "skippedByChance": 0,
+  "lastResponseAt": 0,
+  "updatedAt": null
+}

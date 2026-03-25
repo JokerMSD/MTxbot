@@ -1,0 +1,50 @@
+{
+  "enabled": true,
+  "availability": "livre",
+  "mode": "mtx",
+  "listenMode": "groups",
+  "responseChance": 0.8,
+  "cooldownMs": 12000,
+  "baseDelayMs": 900,
+  "maxDelayMs": 4500,
+  "distractionChance": 0.12,
+  "distractionExtraMs": [1200, 3200],
+  "typingSimulationMs": [600, 1800],
+  "monitorWindowMs": 3500,
+  "duplicateCacheMax": 800,
+  "positiveKeywords": [
+    "corrida",
+    "quem vai",
+    "saida",
+    "saída",
+    "ida",
+    "moto",
+    "passageiro"
+  ],
+  "negativeKeywords": [
+    "ja",
+    "já",
+    "nao",
+    "não",
+    "cancelar",
+    "cancelado",
+    "fechou",
+    "resolvido"
+  ],
+  "pickupSignals": [
+    "eu",
+    "eu vou",
+    "eu pego",
+    "deixa comigo",
+    "tô indo",
+    "to indo"
+  ],
+  "responses": {
+    "mtx": ["eu", "eu vou", "eu pego", "to indo", "deixa comigo"],
+    "ponto": [
+      "Oi! Posso te atender agora.",
+      "Consigo fazer essa corrida sim.",
+      "Estou disponível, pode mandar o local."
+    ]
+  }
+}
